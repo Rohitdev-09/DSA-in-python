@@ -5,8 +5,6 @@ num2 = [2,4,6,8,0,1,3,4,5,6,7]
 result = []
 def fun(i) :
     for i in range (len(num1)) :
-
-        
         r1 = num1[i]
     for i in range (len(num2)) :
         r2 = num2[i]
@@ -19,3 +17,5 @@ def fun(i) :
     fun(i+1)
 fun(0)
 print(result)
+
+# vdgrcfrgcndsv  opeu
