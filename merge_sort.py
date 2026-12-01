@@ -18,4 +18,4 @@ def fun(i) :
 fun(0)
 print(result)
 
-# vdgrcfrgcndsv  opeu
+# vdgrcfrgcnnfjdsiu iwe ds
