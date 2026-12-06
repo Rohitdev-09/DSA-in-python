@@ -1,5 +1,5 @@
 class student :
-    college = "ST ANDREWS INSTITUTE OF TECHNOLOGY AND MANAGEMENT"
+    college = "ST ANDREW'S INSTITUTE OF TECHNOLOGY AND MANAGEMENT"
 
     @classmethod
     def change_college(cls, name) :
