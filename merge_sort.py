@@ -22,7 +22,7 @@ def merge (left, right) :
             j+=1
     return result
 
-#print(merge(left, right))
+print(merge(left, right))
 
 # merge sort
 arr = [9,7,6,4,3,2,2,5,6,0,7,6,5,4,2,3,4,2]
