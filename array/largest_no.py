@@ -6,3 +6,10 @@ for i in range (1, len(arr)) :
     if largest <= arr[i] :
         largest = arr[i] 
 print(f"Largest no : {largest}")
+
+# Method 2
+largest = float("-inf")
+for i in range (1, len(arr)) :
+    if largest <= arr[i] :
+        largest = arr[i] 
+print(f"Largest no : {largest}")
