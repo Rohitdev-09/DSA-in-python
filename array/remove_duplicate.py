@@ -1,4 +1,4 @@
-arr = [1,2,2,3,4,5,6,7,8,9]
+arr = [1,2,2,3,4,5,6,7,7,8,9]
 
 # Method 1 Brute force  
 duplicate = {}
@@ -18,7 +18,7 @@ i = 0
 j = i+1
 while j<len(arr) :
     if arr[i] != arr[j] :
-        i = i+1
+        i+=1
         arr[i], arr[j] = arr[j], arr[i]
     j+=1
 print(f"unique element {i+1}")
