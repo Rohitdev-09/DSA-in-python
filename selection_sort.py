@@ -8,7 +8,7 @@ for i in range (len(num)) :
             min_index = j
     num[i], num[min_index] = num[min_index], num[i]
 print(num)
-
+# O(N²) Time Complexity
 
 # decreasing order
 for i in range (len(num)) :
@@ -18,3 +18,4 @@ for i in range (len(num)) :
             max_index = j
     num[i], num[max_index] = num[max_index], num[i]
 print(num)
+# O(N²) Time Complexity
