@@ -6,6 +6,7 @@ for i in range (len(num)) :
         if num[j] > num[j+1] :
             num[j], num[j+1] = num[j+1], num[j]
 print(num)
+# T.c = O(N*N) and S.c = O(1)
 
 
 # Increasing order
@@ -18,6 +19,7 @@ for i in range (len(num)-2, -1,-1) :
     if is_swap == False :
         break
 print(num)
+# T.c = O(N) and S.c = O(1)
 
 
 # Decreasing order
@@ -30,3 +32,4 @@ for i in range (len(num)-2, -1,-1):
     if is_swap == False :
         break
 print(num)
+# T.c = O(N) and S.c = O(1)
