@@ -9,7 +9,7 @@ for i in range (1, len(num)) :
         j -= 1
     num[j+1] = key
 print(num)
-
+# T.c = O(N*N) and S.c = O(1)
 
 # Decreasing order
 for i in range (1, len(num)) :
@@ -20,3 +20,4 @@ for i in range (1, len(num)) :
         j -= 1
     num[j+1] = key
 print(num)
+# T.c = O(N*N) and S.c = O(1)
