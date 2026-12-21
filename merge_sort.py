@@ -57,3 +57,5 @@ def merge_sort (arr) :
     return merge(left,right)
         
 print(merge_sort(arr))
+
+# T.c = O(NlogN) and S.c = O(1)
