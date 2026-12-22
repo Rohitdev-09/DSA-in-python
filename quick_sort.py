@@ -22,3 +22,4 @@ def quick (arr, low, high) :
         
 quick(arr, 0, len(arr)-1)
 print(arr)
+# T.c = O(NlogN) and S.c = O(1)
