@@ -5,6 +5,7 @@ new = num
 for i in range (1, new+1) :
     if new % i == 0 :
         print(i)
+# T.c = O(n) and S.c = O(1)
 
 
 #factors of the number with less time and space complexity
@@ -16,6 +17,7 @@ for i in range (1, (num//2)+1) :
         result.append(i)
 result.append(num)
 print(result)
+# T.c = O(n) and S.c = O(k)
 
 
 #factors of the number with less time and space complexity than second method
@@ -30,3 +32,4 @@ for i in range (1, int(sqrt(num))+1) :
             result.append(num//i)
 result.sort()
 print(result)
+# T.c = O(√n + k log k) and S.c = O(k)
