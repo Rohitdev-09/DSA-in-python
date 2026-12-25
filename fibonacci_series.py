@@ -9,6 +9,7 @@ for i in range (num) :
     else :
         fib.append(fib[i-1]+fib[i-2])
 print(fib)
+# T.c = O(N) and S.c = O(N)
 
 # nth fibonacci no.
 def fib(num) :
@@ -16,3 +17,4 @@ def fib(num) :
         return num
     return fib(num-1) + fib(num-2)
 print(fib(num))
+# T.c = O(2^N) and S.c = O(N)
