@@ -12,7 +12,7 @@ print(max)
 # T.c = O(N*N) and S.c = O(1)
 
 # optimal
-maxi = float("-int")
+maxi = float("-inf")
 total = 0
 for i in range (0, len(arr)) :
     total = total + arr[i]
