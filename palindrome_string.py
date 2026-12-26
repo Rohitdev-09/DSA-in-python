@@ -12,6 +12,7 @@ if test1 == test2 :
     print ("it is plaindrome")
 else :
     print("it is not a plaindrome")
+# T.c = O(2^N) and S.c = O(N)
 
 
 # checking a plaindrome no.   -> Recursion method
@@ -21,8 +22,8 @@ def fun(string, left, right) :
     if string[left] != string[right] :
         return "it is not a plaindrome"
     return fun(string, left+1, right-1)
-
 print(fun(string, 0, len(string)-1))
+# T.c = O(N) and S.c = O(1)
 
 
 # checking a plaindrome no.   -> while loop method
@@ -35,5 +36,5 @@ def fun1(string) :
         left += 1
         right -= 1 
     return "it is plaindrome"  
-
 print(fun1(string))
+# T.c = O(N) and S.c = O(1)
