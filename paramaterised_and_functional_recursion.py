@@ -5,8 +5,8 @@ def sum(i,n,total = 0) :
         return 
     total = total + i
     sum(i+1,n,total)
-
 sum(1,10)
+# T.c = O(N) and S.c = O(N)
 
 #functional recursion
 def fun(n) :
@@ -14,6 +14,7 @@ def fun(n) :
         return 1
     return n + fun(n-1)
 print(fun(10))
+# T.c = O(N) and S.c = O(N)
 
 #functional recursion
 def fun2(n) :
@@ -21,3 +22,4 @@ def fun2(n) :
         return 1
     return n * fun2(n-1)
 print(fun2(10))
+# T.c = O(N) and S.c = O(N)
